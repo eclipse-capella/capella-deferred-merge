@@ -23,7 +23,7 @@ spec:
     environment {
         BUILD_KEY = (github.isPullRequest() ? CHANGE_TARGET : BRANCH_NAME).replaceFirst(/^v/, '')
         CAPELLA_PRODUCT_PATH = "${WORKSPACE}/capella/capella"
-        CAPELLA_BRANCH = 'master'
+        CAPELLA_BRANCH = '2026.12.0'
         JACOCO_VERSION = '0.8.15'
       }
 
